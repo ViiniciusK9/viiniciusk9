@@ -1,0 +1,29 @@
+name: Atualizar card de linguagens
+
+on:
+  schedule:
+    - cron: "23 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  top-langs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          core_version: 2.3.1
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=5&size_weight=0&count_weight=1&hide=jupyter%20notebook,html,css,scss,blade,hack,makefile,dockerfile,shell&hide_title=true&hide_border=true&theme=transparent
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+      - name: Salvar card
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/top-langs.svg
+          git diff --cached --quiet || (git commit -m "chore: atualiza card de linguagens" && git push)

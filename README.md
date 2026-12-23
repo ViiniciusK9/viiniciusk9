@@ -1,48 +1,38 @@
-# Olá, eu sou o Vinicius Koncicoski 👋
+# Vinicius Koncicoski
 
-Desenvolvedor Full Stack movido por curiosidade. Sempre estudando e construindo algo novo.
+Desenvolvedor full stack com foco em **backend e cloud**. Construo APIs, processamento assíncrono e aplicações web com Python e TypeScript, da modelagem de dados ao deploy na AWS.
 
-## Sobre mim
+Hoje atuo como consultor de tecnologia no desenvolvimento de aplicações corporativas.
 
-Comecei a programar em **2019** com **Python**, assistindo às aulas do Gustavo Guanabara, e desde então não parei mais. Sou formado em **Ciência da Computação** pela **UFFS**, atuo como Consultor de Tecnologia e venho construindo minha trajetória em desenvolvimento full stack, com afinidade por backend, arquitetura, cloud e infraestrutura.
+[LinkedIn](https://www.linkedin.com/in/vinicius-koncicoski-3bb459211/) · [Portfólio](https://viiniciusk9.github.io/portfolio-vivo/)
 
-Durante a graduação, participei da Maratona de Programação da SBC (ICPC), o que fortaleceu bastante minha base em lógica e algoritmos. Gosto de entender como as coisas funcionam por baixo dos panos e acompanhar projetos de ponta a ponta, da modelagem de dados até o deploy em produção.
+## O que faço no dia a dia
 
----
+A maior parte do meu código está em repositórios privados. Em resumo:
 
-## Portfólio
+- **Cloud e CI/CD:** ambientes em produção na AWS com ECS Fargate, ECR, RDS, ALB e Route 53, e deploy contínuo pelo GitHub Actions.
+- **Processamento assíncrono:** filas com Celery, SQS e S3, com foco em idempotência e rastreabilidade.
+- **Desenvolvimento full stack:** APIs com FastAPI e NestJS, interfaces com Next.js, React e Leaflet, e dados no PostgreSQL.
 
-- **[Portfólio vivo](https://github.com/ViiniciusK9/portfolio-vivo)** — Site versionado com Git desde o primeiro commit, onde o histórico mostra o que eu fiz e como eu trabalho
+## Stack principal
 
----
+<img src="https://skillicons.dev/icons?i=py,fastapi,ts,nestjs,nextjs,react,postgres,aws,docker,githubactions" alt="Python, FastAPI, TypeScript, NestJS, Next.js, React, PostgreSQL, AWS, Docker e GitHub Actions" />
 
-## Tecnologias
+Antes disso, trabalhei bastante com PHP e Laravel.
 
-**No meu dia a dia:**
+## Projetos
 
-- **Linguagens:** Python, TypeScript, JavaScript, PHP
-- **Backend:** FastAPI, NestJS, Celery
-- **Frontend:** Next.js, React, Bootstrap
-- **Banco de Dados & Cache:** PostgreSQL, Redis, Liquibase
-- **Cloud & Infraestrutura:** AWS (ECS, ECR, RDS, S3, SQS, ALB, Route 53), Docker, GitHub Actions, Git
+- **[car_api](https://github.com/ViiniciusK9/car_api):** API em FastAPI com JWT, migrations, testes e documentação, feita em curso.
+- **[portfolio-vivo](https://github.com/ViiniciusK9/portfolio-vivo):** site no GitHub Pages atualizado com GitHub Actions e IA, com revisão por pull request.
 
-**Estudando e aprofundando:**
+## Linguagens nos meus repositórios públicos
 
-- **Cloud & Orquestração:** AWS (preparação para a certificação _Cloud Practitioner_) e Kubernetes (EKS)
-- **Arquitetura & Qualidade:** NestJS, DDD, Clean Architecture e TDD
-- **IA:** Explorando ferramentas de inteligência artificial para o fluxo de desenvolvimento
+<img src="./profile/top-langs.svg" alt="Linguagens mais presentes nos meus repositórios públicos" />
 
----
+<sub>Por número de repositórios, incluindo estudos e faculdade. Atualizado toda semana pelo GitHub Actions.</sub>
 
-## Projetos e estudos atuais
+## Agora
 
-- **[API da Loja Ágil](https://github.com/ViiniciusK9/api-loja-agil)** — API desenvolvida com NestJS aplicando DDD, Clean Architecture e TDD.
-- **[Car API](https://github.com/ViiniciusK9/car_api)** — API de carros desenvolvida durante meus estudos de FastAPI.
-- **[Campo Minado](https://github.com/ViiniciusK9/campo_minado)** — Jogo de campo minado desenvolvido em Python.
-- **Em andamento:** Aprofundando estudos em NestJS, TDD e DDD com foco em qualidade de código, além da preparação para a certificação **AWS Cloud Practitioner**.
+Estudando para a **AWS Cloud Practitioner** e aprofundando Kubernetes, DDD e testes com NestJS.
 
----
-
-## Contato
-
-- [LinkedIn](https://www.linkedin.com/in/vinicius-koncicoski-3bb459211/)
+Formado em Ciência da Computação pela UFFS. Participei da Maratona de Programação da SBC, e minhas soluções de algoritmos estão em [tasks](https://github.com/ViiniciusK9/tasks).
